@@ -1,3 +1,19 @@
+# Sistema Escolar de Exemplo
+
+## Exemplo de aula
+
+Na aula do dia ***04/05/2026*** o professor da disciplina de Banco de Dados I apresentou a ferramenta de linha de código para gerar representações MER, chamada Mermaid
+
+### Exemplo
+
+Para utilizar o Mermaid, usamos inicial três crases seguido da palavra mermaid. Em seguida digitamos a palavra erDiagram para criar um diagrama de entidade e relacionamento.
+
+Neste exemplo temos 04 classes chamadas:
+* ALUNO,
+* DISCIPLINA,
+* CURSO e
+* PROFESSOR
+
 ```mermaid
 erDiagram
     ALUNO {
